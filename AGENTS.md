@@ -15,7 +15,7 @@ Run commands from the repository root. The tested environment uses Rust 1.90 and
 
 ## Style and Testing
 
-Use rustfmt defaults, four-space indentation, snake_case functions, and UpperCamelCase types. Keep button labels in Russian and logs, status messages, and errors in English. Commit Cargo.lock alongside dependency changes.
+Use rustfmt defaults, four-space indentation, snake_case functions, and UpperCamelCase types. Keep button labels, logs, status messages, and errors in English. Commit Cargo.lock alongside dependency changes.
 
 Add descriptive `#[test]` functions to the tests module in `src/lib.rs`. Use the mock transport and temporary directories for protocol tests. Cover malformed requests, duplicate filenames, and transfers crossing the 1 MiB boundary. Only serve files from the last advertised catalog. No coverage threshold is configured.
 
