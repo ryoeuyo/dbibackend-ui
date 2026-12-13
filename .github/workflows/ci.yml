@@ -22,6 +22,9 @@ jobs:
           rustup toolchain install 1.90.0 --profile minimal --component rustfmt,clippy
           rustup override set 1.90.0
 
+      - name: Cache Cargo dependencies and build artifacts
+        uses: Swatinem/rust-cache@v2
+
       - name: Check formatting
         run: cargo fmt --check
 
