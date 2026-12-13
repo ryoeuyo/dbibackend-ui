@@ -38,10 +38,10 @@ To update, quit the app, update your local copy of the repository, and rerun the
 
 **The Switch can access every supported file in the selected folder and its subfolders.** The arrow buttons only change the preview.
 
-1. Click **Choose folder** (Выбрать папку). DBI 3D scans for `.nsp`, `.nsz`, and `.xci` files. Give each file a unique name, even across subfolders, so DBI can distinguish them.
+1. Click **Choose folder**. DBI 3D scans for `.nsp`, `.nsz`, and `.xci` files. Give each file a unique name, even across subfolders, so DBI can distinguish them.
 2. Connect your Switch to your Mac with a USB data cable.
-3. Click **Share entire folder over USB** (Открыть всю папку по USB). On your Switch, open DBI v202 or later and select USB installation.
-4. Once the transfer finishes, click **Stop USB** (Остановить USB) if the session is still active.
+3. Click **Share entire folder over USB**. On your Switch, open DBI v202 or later and select USB installation.
+4. Once the transfer finishes, click **Stop USB** if the session is still active.
 
 ## Development
 

@@ -204,7 +204,7 @@ impl Render for Library {
                     .justify_between()
                     .child(div().text_xl().child("DBI  /  3D"))
                     .child(
-                        button("folder", "Выбрать папку")
+                        button("folder", "Choose folder")
                             .when(active, |s| s.opacity(0.4))
                             .on_click(cx.listener(|app, _, _, cx| {
                                 if app.stop.is_some() {
@@ -279,9 +279,9 @@ impl Render for Library {
                 button(
                     "server",
                     if active {
-                        "Остановить USB"
+                        "Stop USB"
                     } else {
-                        "Открыть всю папку по USB"
+                        "Share entire folder over USB"
                     },
                 )
                 .text_center()
