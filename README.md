@@ -2,6 +2,14 @@
 
 DBI 3D is a macOS app built with Rust and GPUI. It transfers files from your Mac to a Nintendo Switch over USB using DBI. Browse your library with the arrow buttons and move the pointer over the 3D case to rotate it. The case color indicates the file format.
 
+## How this fork differs from DBI backend
+
+- The original DBI backend is a Python command-line server. DBI 3D uses Rust and adds a GPUI desktop interface for choosing a folder and controlling the USB session.
+- The library includes an interactive 3D preview with case colors for NSP, NSZ, and XCI files.
+- The macOS installer builds an app bundle with its own icon that you can launch from Finder.
+
+The Switch still uses DBI's USB installation mode.
+
 ## Install on macOS
 
 The build has been tested on Apple Silicon with Rust 1.90. Cargo builds libusb from source as part of the app.
